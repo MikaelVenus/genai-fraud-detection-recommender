@@ -221,3 +221,5 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+fraud_dataset/fraudTest.csv
+fraud_dataset/fraudTrain.csv
