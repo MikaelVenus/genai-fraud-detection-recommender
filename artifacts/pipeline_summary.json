@@ -1,0 +1,20 @@
+{
+  "tier0_metrics": {
+    "engine": "XGBClassifier",
+    "precision": 0.4993,
+    "recall": 0.8685,
+    "f1": 0.6341,
+    "roc_auc": 0.9968,
+    "pr_auc": 0.8334,
+    "tp": 1863,
+    "fp": 1868,
+    "fn": 282,
+    "tn": 551706,
+    "total_test_tx": 555719,
+    "ml_flagged_tx": 3731,
+    "ml_flagged_rate": 0.006713824792745974
+  },
+  "avg_ai_cost_per_tx_usd": 0.00987075,
+  "default_certainty_threshold": 80,
+  "exported_at_utc": "2026-12-10T10:43:45.335496+00:00"
+}
